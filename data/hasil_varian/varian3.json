@@ -1,0 +1,92 @@
+{
+  "varian": 3,
+  "nama": "Penentuan k dengan Davies-Bouldin Index",
+  "kriteria": "Davies-Bouldin Index terendah",
+  "pemeriksa_silang": "Calinski-Harabasz Index tertinggi",
+  "fitur_dipakai": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "k_terpilih": 2,
+  "k_menurut_calinski_harabasz": 7,
+  "kedua_indeks_sepakat": false,
+  "tafsiran": "pemisahan sedang, masih dapat dipertanggungjawabkan",
+  "catatan": "Kedua indeks berbeda: DBI menunjuk k=2, Calinski-Harabasz menunjuk k=7. Selisihnya perlu dijelaskan, bukan diabaikan. Pada k=7 nilai DBI adalah 1.0990, selisih +0.2687 dari nilai terendah. Calinski-Harabasz memuncak pada k yang lebih besar daripada DBI. CH memakai keragaman total sehingga terus membaik selama tambahan klaster mengurangi keragaman dalam klaster, sedangkan DBI hanya menilai pasangan klaster terdekat dan memburuk begitu ada dua klaster bertetangga yang saling berdekatan.",
+  "metrik_utama": {
+    "davies_bouldin": 0.8304
+  },
+  "metrik_pendukung": {
+    "calinski_harabasz": 13758.9,
+    "silhouette": 0.4895,
+    "inertia": 243935.83
+  },
+  "tabel_k": [
+    {
+      "k": 2,
+      "inertia": 243935.8268,
+      "silhouette": 0.4895,
+      "davies_bouldin": 0.8304,
+      "calinski_harabasz": 9793.2167
+    },
+    {
+      "k": 3,
+      "inertia": 204253.9709,
+      "silhouette": 0.219,
+      "davies_bouldin": 1.6156,
+      "calinski_harabasz": 10589.2112
+    },
+    {
+      "k": 4,
+      "inertia": 166276.3686,
+      "silhouette": 0.2094,
+      "davies_bouldin": 1.3777,
+      "calinski_harabasz": 12387.686
+    },
+    {
+      "k": 5,
+      "inertia": 140380.0982,
+      "silhouette": 0.2437,
+      "davies_bouldin": 1.2454,
+      "calinski_harabasz": 13255.3945
+    },
+    {
+      "k": 6,
+      "inertia": 121863.8884,
+      "silhouette": 0.2474,
+      "davies_bouldin": 1.1532,
+      "calinski_harabasz": 13698.4043
+    },
+    {
+      "k": 7,
+      "inertia": 108817.5916,
+      "silhouette": 0.2537,
+      "davies_bouldin": 1.099,
+      "calinski_harabasz": 13758.9109
+    },
+    {
+      "k": 8,
+      "inertia": 102330.8245,
+      "silhouette": 0.2553,
+      "davies_bouldin": 1.1486,
+      "calinski_harabasz": 12982.6286
+    },
+    {
+      "k": 9,
+      "inertia": 97036.2076,
+      "silhouette": 0.2535,
+      "davies_bouldin": 1.1862,
+      "calinski_harabasz": 12312.2472
+    },
+    {
+      "k": 10,
+      "inertia": 92339.5018,
+      "silhouette": 0.226,
+      "davies_bouldin": 1.2338,
+      "calinski_harabasz": 11776.4829
+    }
+  ]
+}
