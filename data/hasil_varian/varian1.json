@@ -1,0 +1,76 @@
+{
+  "varian": 1,
+  "nama": "Penentuan k (Metode Elbow)",
+  "yang_diubah": "Jumlah klaster ditentukan dari titik siku kurva inertia",
+  "fitur_dipakai": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "k_terpilih": 5,
+  "metrik_utama": {
+    "silhouette": 0.2437
+  },
+  "metrik_pendukung": {
+    "inertia": 140380.1
+  },
+  "tabel_k": [
+    {
+      "k": 2,
+      "inertia": 243935.8268,
+      "silhouette": 0.4895,
+      "davies_bouldin": 0.8304
+    },
+    {
+      "k": 3,
+      "inertia": 204253.9709,
+      "silhouette": 0.219,
+      "davies_bouldin": 1.6156
+    },
+    {
+      "k": 4,
+      "inertia": 166276.3686,
+      "silhouette": 0.2094,
+      "davies_bouldin": 1.3777
+    },
+    {
+      "k": 5,
+      "inertia": 140380.0982,
+      "silhouette": 0.2437,
+      "davies_bouldin": 1.2454
+    },
+    {
+      "k": 6,
+      "inertia": 121863.8884,
+      "silhouette": 0.2474,
+      "davies_bouldin": 1.1532
+    },
+    {
+      "k": 7,
+      "inertia": 108817.5916,
+      "silhouette": 0.2537,
+      "davies_bouldin": 1.099
+    },
+    {
+      "k": 8,
+      "inertia": 102330.8245,
+      "silhouette": 0.2553,
+      "davies_bouldin": 1.1486
+    },
+    {
+      "k": 9,
+      "inertia": 97036.2076,
+      "silhouette": 0.2535,
+      "davies_bouldin": 1.1862
+    },
+    {
+      "k": 10,
+      "inertia": 92339.5018,
+      "silhouette": 0.226,
+      "davies_bouldin": 1.2338
+    }
+  ]
+}
