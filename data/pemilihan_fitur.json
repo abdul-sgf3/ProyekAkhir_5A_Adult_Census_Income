@@ -1,0 +1,105 @@
+{
+  "k_terpilih": 5,
+  "asal_k": "ditetapkan kelompok lewat K_KELOMPOK (usulan otomatis: 2)",
+  "himpunan_A": {
+    "fitur": [
+      "age",
+      "fnlwgt",
+      "education-num",
+      "capital-gain",
+      "capital-loss",
+      "hours-per-week"
+    ],
+    "silhouette": 0.2437,
+    "davies_bouldin": 1.2454,
+    "inertia": 140380.1
+  },
+  "himpunan_B": {
+    "fitur": [
+      "age",
+      "fnlwgt",
+      "education-num",
+      "capital-gain",
+      "capital-loss",
+      "hours-per-week"
+    ],
+    "silhouette": 0.2437,
+    "davies_bouldin": 1.2454,
+    "inertia": 140380.1
+  },
+  "dibuang_kembar": [],
+  "dibuang_datar": [],
+  "himpunan_terpilih": "B",
+  "fitur_terpilih": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "metrik_utama": {
+    "silhouette": 0.2437
+  },
+  "metrik_pendukung": {
+    "inertia": 140380.1,
+    "davies_bouldin": 1.2454
+  },
+  "catatan": "Selisihnya di bawah 0,01 sehingga kedua himpunan praktis setara. Himpunan dengan fitur lebih sedikit tetap dipilih karena aplikasi webnya meminta lebih sedikit isian kepada pengguna.",
+  "jumlah_anggota": {
+    "0": 13461,
+    "1": 2142,
+    "2": 10512,
+    "3": 2239,
+    "4": 20459
+  },
+  "profil_relatif": {
+    "0": {
+      "age": 1.03,
+      "fnlwgt": -0.25,
+      "education-num": -0.18,
+      "capital-gain": -0.17,
+      "capital-loss": -0.22,
+      "hours-per-week": -0.43
+    },
+    "1": {
+      "age": 0.52,
+      "fnlwgt": -0.01,
+      "education-num": 0.81,
+      "capital-gain": 4.25,
+      "capital-loss": -0.22,
+      "hours-per-week": 0.57
+    },
+    "2": {
+      "age": 0.04,
+      "fnlwgt": -0.07,
+      "education-num": 0.33,
+      "capital-gain": -0.18,
+      "capital-loss": -0.22,
+      "hours-per-week": 1.43
+    },
+    "3": {
+      "age": 0.23,
+      "fnlwgt": -0.0,
+      "education-num": 0.37,
+      "capital-gain": -0.25,
+      "capital-loss": 4.53,
+      "hours-per-week": 0.27
+    },
+    "4": {
+      "age": -0.78,
+      "fnlwgt": 0.2,
+      "education-num": -0.17,
+      "capital-gain": -0.21,
+      "capital-loss": -0.22,
+      "hours-per-week": -0.54
+    }
+  },
+  "nama_otomatis": {
+    "0": "age tinggi, hours-per-week rendah",
+    "1": "capital-gain tinggi, education-num tinggi",
+    "2": "hours-per-week tinggi, education-num tinggi",
+    "3": "capital-loss tinggi, education-num tinggi",
+    "4": "age rendah, hours-per-week rendah"
+  }
+}
