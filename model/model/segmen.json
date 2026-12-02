@@ -1,0 +1,143 @@
+{
+  "k": 5,
+  "silhouette": 0.2437,
+  "davies_bouldin": 1.2454,
+  "ari_rata_rata": 0.995,
+  "jumlah_baris": 48813,
+  "jumlah_anggota": {
+    "0": 13461,
+    "1": 2142,
+    "2": 10512,
+    "3": 2239,
+    "4": 20459
+  },
+  "asal_keputusan": "Bagian 5 kelompok",
+  "himpunan_fitur": "B",
+  "versi_sklearn": "1.6.1",
+  "nama_segmen": {
+    "0": "Pekerja usia lebih tua dengan jam kerja di bawah rata-rata",
+    "1": "Pemilik keuntungan modal besar dan berpendidikan tinggi",
+    "2": "Pekerja dengan jam kerja panjang",
+    "3": "Pemilik kerugian modal besar",
+    "4": "Pekerja muda dengan jam kerja di bawah rata-rata"
+  },
+  "profil_relatif": {
+    "0": {
+      "age": 1.03,
+      "fnlwgt": -0.25,
+      "education-num": -0.18,
+      "capital-gain": -0.17,
+      "capital-loss": -0.22,
+      "hours-per-week": -0.43
+    },
+    "1": {
+      "age": 0.52,
+      "fnlwgt": -0.01,
+      "education-num": 0.81,
+      "capital-gain": 4.25,
+      "capital-loss": -0.22,
+      "hours-per-week": 0.57
+    },
+    "2": {
+      "age": 0.04,
+      "fnlwgt": -0.07,
+      "education-num": 0.33,
+      "capital-gain": -0.18,
+      "capital-loss": -0.22,
+      "hours-per-week": 1.43
+    },
+    "3": {
+      "age": 0.23,
+      "fnlwgt": -0.0,
+      "education-num": 0.37,
+      "capital-gain": -0.25,
+      "capital-loss": 4.53,
+      "hours-per-week": 0.27
+    },
+    "4": {
+      "age": -0.78,
+      "fnlwgt": 0.2,
+      "education-num": -0.17,
+      "capital-gain": -0.21,
+      "capital-loss": -0.22,
+      "hours-per-week": -0.54
+    }
+  },
+  "masukan": [
+    {
+      "kolom": "age",
+      "label": "Usia",
+      "satuan": "tahun",
+      "bulat": true,
+      "min": 17.0,
+      "maks": 78.0,
+      "awal": 37.0,
+      "rata": 38.62255956405056,
+      "sd": 13.62962272160322
+    },
+    {
+      "kolom": "fnlwgt",
+      "label": "Bobot sampel sensus",
+      "satuan": "bobot",
+      "bulat": false,
+      "min": 12285.0,
+      "maks": 417717.5,
+      "awal": 178140.0,
+      "rata": 186770.9204412759,
+      "sd": 95320.2718557869
+    },
+    {
+      "kolom": "education-num",
+      "label": "Tingkat pendidikan",
+      "satuan": "tahun pendidikan",
+      "bulat": false,
+      "min": 4.5,
+      "maks": 16.0,
+      "awal": 10.0,
+      "rata": 10.122498105013008,
+      "sd": 2.4566710357040793
+    },
+    {
+      "kolom": "capital-gain",
+      "label": "Keuntungan modal",
+      "satuan": "USD",
+      "bulat": true,
+      "min": 0.0,
+      "maks": 15024.0,
+      "awal": 0.0,
+      "rata": 626.1391022883248,
+      "sd": 2502.641055377144
+    },
+    {
+      "kolom": "capital-loss",
+      "label": "Kerugian modal",
+      "satuan": "USD",
+      "bulat": true,
+      "min": 0.0,
+      "maks": 2001.0,
+      "awal": 0.0,
+      "rata": 84.33138713047754,
+      "sd": 384.7559537814685
+    },
+    {
+      "kolom": "hours-per-week",
+      "label": "Jam kerja per minggu",
+      "satuan": "jam",
+      "bulat": false,
+      "min": 32.5,
+      "maks": 52.5,
+      "awal": 40.0,
+      "rata": 41.19370864318932,
+      "sd": 6.185151383627558
+    }
+  ],
+  "keterbatasan": "Model ini dibuat untuk latihan metode klastering pada data sensus Adult, bukan untuk keputusan nyata tentang pekerjaan, penghasilan, atau penilaian seseorang. Keluarannya adalah nomor segmen berdasarkan kemiripan pola, bukan prediksi dan bukan skor.",
+  "tindakan_disarankan": {
+    "0": "Tawarkan pekerjaan paruh waktu yang fleksibel dan layanan persiapan masa pensiun.",
+    "1": "Tawarkan layanan perencanaan investasi dan pajak atas keuntungan modal.",
+    "2": "Perhatikan beban kerja; pertimbangkan jam kerja fleksibel dan program kesejahteraan.",
+    "3": "Tawarkan konsultasi pengelolaan risiko investasi dan perencanaan keuangan.",
+    "4": "Tawarkan pelatihan keterampilan dan program pengembangan karier awal."
+  },
+  "nama_diisi_manual": true
+}
