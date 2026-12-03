@@ -162,8 +162,8 @@ Tahap ini dikerjakan **satu kali oleh kelompok** dalam satu sesi Colab (Bagian 6
 
 | Item                      | Isi                                                        |
 | ------------------------- | ---------------------------------------------------------- |
-| **URL aplikasi publik**   | `[ISI: https://<nama-aplikasi>.streamlit.app]`             |
-| Repositori GitHub         | `[ISI: https://github.com/<akun>/<nama-repo>]` (publik)    |
+| **URL aplikasi publik**   | `https://proyekakhir5aadultcensusincome.streamlit.app/`    |
+| Repositori GitHub         | `https://github.com/abdul-sgf3/ProyekAkhir_5A_Adult_Census_Income.git`             |
 | Versi Python di Streamlit | 3.12 (dipilih di Advanced settings sebelum Deploy)         |
 | Versi scikit-learn        | 1.6.1 (pelatihan dan `requirements.txt` sama)              |
 
